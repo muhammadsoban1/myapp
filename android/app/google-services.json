@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "398418126943",
+    "project_id": "cravify-ad175",
+    "storage_bucket": "cravify-ad175.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:398418126943:android:8c3b4a9a35767ad30793ea",
+        "android_client_info": {
+          "package_name": "com.example.myapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyALwBF83Nj6JNAUYjQE-cDMH13RERUs5Fs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
